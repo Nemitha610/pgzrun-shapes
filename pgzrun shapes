@@ -1,0 +1,18 @@
+import pgzrun 
+WIDTH = 400
+HEIGHT = 400
+TITLE = 'SHAPES'
+rect = Rect(200,200, 100,50)
+def draw():
+    screen.fill('light blue')
+    screen.draw.rect(rect,'red')
+    screen.draw.filled_rect(rect,'red')
+    screen.draw.circle((100,100), 75, 'orange')
+    screen.draw.filled_circle((100,100), 75, 'orange')
+    screen.draw.line((300,375),(400,375), 'goldenrod' )
+    screen.draw.text('hello',(150,200))
+def update():
+    pass
+
+
+pgzrun.go()
