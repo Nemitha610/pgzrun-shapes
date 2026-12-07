@@ -1,0 +1,23 @@
+import pgzrun
+
+WIDTH = 400
+HEIGHT = 400
+TITLE = 'Pattern'
+rect = Rect(200,200, 200,300)
+rect.center = 200,200
+def draw():
+    screen.fill('black')
+    Width = 200
+    Height = 300
+    for i in range(30):
+        rect = Rect(200,200, Width,Height)
+        rect.center = 200,200
+        screen.draw.rect(rect,'red')
+        Width +=10
+        Height-=10
+        
+
+    
+
+
+pgzrun.go()
